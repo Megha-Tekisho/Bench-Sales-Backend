@@ -1,0 +1,10 @@
+Backend Engineer - Job Description
+
+Required Skills:
+Python, FastAPI, Docker, Kubernetes, AWS, PostgreSQL, SQL,
+CI/CD, Git, Linux, Microservices, REST API, Machine Learning
+
+Responsibilities:
+- Design and build microservices
+- Manage CI/CD pipelines
+- Deploy to Kubernetes on AWS

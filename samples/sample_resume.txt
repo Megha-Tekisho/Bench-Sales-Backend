@@ -1,0 +1,10 @@
+John Doe
+Backend Engineer
+
+Skills: Python, FastAPI, SQL, PostgreSQL, Docker, AWS, Git,
+Machine Learning, Pandas, Numpy, Linux, REST API, Flask
+
+Experience:
+- Built REST APIs with FastAPI and PostgreSQL
+- Deployed services on AWS using Docker
+- Worked with Git for version control
